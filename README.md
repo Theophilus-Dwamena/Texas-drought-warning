@@ -1,7 +1,5 @@
 # Machine-learning complexity for county drought early warning
 
-This repository holds the code behind the paper of the same title. It takes the study from the download of the raw data to the tables and data figures of the paper and its Supporting Information.
-
 The study forecasts two drought events for each of the 254 counties of Texas, week by week. **Onset** is a county without drought reaching category D1 or worse on the U.S. Drought Monitor (USDM). **Intensification** is a county already in drought (D1 to D3) moving up at least one category. Each event is forecast 2, 4 and 8 weeks ahead, which gives six forecasting problems. Logistic regression, random forests and boosted trees are compared with each other, with ensembles of them and with two simple baselines (seasonal climatology and a drought-state transition model). The years 2001–2015 are used for training, 2016–2019 for validation and 2020–2025 as test years. The test years were not used to choose any model, setting or alert threshold.
 
 ## Data
